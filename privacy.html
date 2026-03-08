@@ -317,7 +317,7 @@
 
         <header>
             <h1>Privacy Policy</h1>
-            <p class="last-updated">Last Updated: November 6, 2025</p>
+            <p class="last-updated">Last Updated: March 7, 2026</p>
         </header>
 
         <nav class="toc" aria-label="Table of Contents">
@@ -327,13 +327,14 @@
                 <li><a href="#how-we-use">2. How We Use Your Information</a></li>
                 <li><a href="#data-storage">3. Data Storage and Security</a></li>
                 <li><a href="#healthkit">4. HealthKit Integration</a></li>
-                <li><a href="#data-sharing">5. Data Sharing</a></li>
-                <li><a href="#childrens-privacy">6. Children's Privacy</a></li>
-                <li><a href="#analytics">7. Analytics and Tracking</a></li>
-                <li><a href="#your-rights">8. Your Rights</a></li>
-                <li><a href="#changes">9. Changes to This Policy</a></li>
-                <li><a href="#contact">10. Contact Us</a></li>
-                <li><a href="#disclaimer">11. Medical Disclaimer</a></li>
+                <li><a href="#ai-processing">5. AI-Powered Food Analysis</a></li>
+                <li><a href="#data-sharing">6. Data Sharing</a></li>
+                <li><a href="#childrens-privacy">7. Children's Privacy</a></li>
+                <li><a href="#analytics">8. Analytics and Tracking</a></li>
+                <li><a href="#your-rights">9. Your Rights</a></li>
+                <li><a href="#changes">10. Changes to This Policy</a></li>
+                <li><a href="#contact">11. Contact Us</a></li>
+                <li><a href="#disclaimer">12. Medical Disclaimer</a></li>
             </ul>
         </nav>
 
@@ -351,6 +352,18 @@
 
             <div class="note">
                 <p><strong>Key Point:</strong> All health data is stored locally on your device using Core Data. We do not have access to this information, and it is never transmitted to our servers.</p>
+            </div>
+
+            <h3>Meal Analysis Data</h3>
+            <p>When you use AI-powered food analysis features, the following data may be sent to external services for processing:</p>
+            <ul>
+                <li><strong>Meal Photos:</strong> Images you photograph are sent to our secure cloud service for AI food identification</li>
+                <li><strong>Food Names:</strong> Text you type when searching or logging foods is sent for nutrition and dietary compliance estimation</li>
+                <li><strong>Barcodes:</strong> Scanned product barcodes are sent to the Open Food Facts database to retrieve product and ingredient information</li>
+            </ul>
+
+            <div class="note">
+                <p><strong>Key Point:</strong> Meal analysis data is only sent when you actively use these features (camera, text search, or barcode scanner). No images, food names, or barcodes are sent automatically or in the background. This data is processed transiently and is not stored on our servers after the response is returned.</p>
             </div>
 
             <h3>Technical Data</h3>
@@ -434,8 +447,27 @@
             <p><strong>Control:</strong> You can change or revoke permissions via iOS Settings → Privacy & Security → Health → Tract.</p>
         </section>
 
+        <section id="ai-processing">
+            <h2>5. AI-Powered Food Analysis</h2>
+
+            <p>Tract offers optional AI-powered features to help you log meals and understand their nutritional and dietary impact. These features require an internet connection and involve sending limited data to external services.</p>
+
+            <h3>Photo Recognition</h3>
+            <p>When you photograph a meal, the image is sent to our secure cloud proxy for AI-powered food identification. The image is used solely to identify foods and estimate nutrition data. Images are processed in real time and are <strong>not retained</strong> after the response is returned.</p>
+
+            <h3>Text-Based Nutrition Estimation</h3>
+            <p>When you type food names, the text is sent to our secure cloud proxy to estimate nutrition and dietary compliance data (e.g., FODMAP levels, SCD classification). Only the food names you enter are sent—no health data, account information, or device identifiers are included.</p>
+
+            <h3>Barcode Scanning</h3>
+            <p>When you scan a product barcode, the barcode number is sent to <a href="https://world.openfoodfacts.org/" target="_blank" rel="noopener noreferrer">Open Food Facts</a>, a public, open-source food product database, to retrieve product name, ingredients, and nutrition information. No personal data is sent with the request.</p>
+
+            <div class="note">
+                <p><strong>Key Point:</strong> No health data, personal identifiers, or device information is transmitted during meal analysis. These features are entirely optional and only activate when you explicitly use them.</p>
+            </div>
+        </section>
+
         <section id="data-sharing">
-            <h2>5. Data Sharing</h2>
+            <h2>6. Data Sharing</h2>
 
             <div class="note">
                 <p><strong>Core Policy:</strong> We do not share, sell, or distribute your personal health information to any third parties.</p>
@@ -444,6 +476,11 @@
             <h3>Analytics Service Provider</h3>
             <p><strong>Amplitude:</strong> Receives anonymized technical data only (app events, feature usage, performance metrics)—never health data.</p>
             <p><a href="https://amplitude.com/privacy" target="_blank" rel="noopener noreferrer">Amplitude Privacy Policy</a></p>
+
+            <h3>AI Food Analysis Providers</h3>
+            <p><strong>Cloud Proxy:</strong> Meal photos and food names are processed through our secure cloud proxy for AI-powered food identification and nutrition estimation. Data is processed transiently and not retained.</p>
+            <p><strong>Open Food Facts:</strong> Barcode numbers are sent to the Open Food Facts open-source database to retrieve product information. No personal data is included.</p>
+            <p><a href="https://world.openfoodfacts.org/terms-of-use" target="_blank" rel="noopener noreferrer">Open Food Facts Terms of Use</a></p>
 
             <h3>User-Initiated Sharing</h3>
             <p>Occurs only when you explicitly choose to:</p>
@@ -454,12 +491,12 @@
         </section>
 
         <section id="childrens-privacy">
-            <h2>6. Children's Privacy</h2>
+            <h2>7. Children's Privacy</h2>
             <p>The app is not intended for users under 16. We do not knowingly collect information from children under 16.</p>
         </section>
 
         <section id="analytics">
-            <h2>7. Analytics and Tracking</h2>
+            <h2>8. Analytics and Tracking</h2>
 
             <h3>Data Collection Details</h3>
             <ul>
@@ -490,7 +527,7 @@
         </section>
 
         <section id="your-rights">
-            <h2>8. Your Rights</h2>
+            <h2>9. Your Rights</h2>
             <p>You maintain complete control:</p>
             <ul>
                 <li><strong>Access:</strong> View all data within the app</li>
@@ -501,25 +538,25 @@
         </section>
 
         <section id="changes">
-            <h2>9. Changes to This Policy</h2>
+            <h2>10. Changes to This Policy</h2>
             <p>We may update this policy with notifications via posting and updating the "Last Updated" date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
         </section>
 
         <section id="contact">
-            <h2>10. Contact Us</h2>
+            <h2>11. Contact Us</h2>
             <p><strong>Email:</strong> <a href="mailto:gettract@gmail.com">gettract@gmail.com</a></p>
             <p>For privacy-related questions, data deletion requests, or concerns, please reach out via email.</p>
         </section>
 
         <section id="disclaimer">
-            <h2>11. Medical Disclaimer</h2>
+            <h2>12. Medical Disclaimer</h2>
             <div class="note">
                 <p>Tract is for informational and tracking purposes only. It is not intended to diagnose, treat, cure, or prevent any disease. Always consult with qualified healthcare professionals regarding your health condition and treatment.</p>
             </div>
         </section>
 
         <footer>
-            <p>&copy; 2025 Tract. All rights reserved.</p>
+            <p>&copy; 2026 Tract. All rights reserved.</p>
             <p><a href="/">Home</a> | <a href="support">Support</a> | <a href="mailto:gettract@gmail.com">Contact</a></p>
         </footer>
     </main>
